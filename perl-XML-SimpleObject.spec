@@ -3,12 +3,11 @@
 
 Name:       perl-%{upstream_name}
 Version:    %{upstream_version}
-Release:    2
-
+Release:    3
 Summary:    Perl extension allowing a simple(r) object representation of an XML::LibXML DOM object
 License:    GPL+ or Artistic
 Group:      Development/Perl
-Url:        https://search.cpan.org/dist/%{upstream_name}
+Url:        https://metacpan.org/dist/XML-SimpleObject
 Source0:    http://www.cpan.org/modules/by-module/XML/%{upstream_name}-%{upstream_version}.tar.gz
 BuildArch: noarch
 BuildRequires:	make
